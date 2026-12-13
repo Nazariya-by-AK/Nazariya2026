@@ -1,5 +1,5 @@
 # Nazariya by Afsana Khatoon: multi-page site
-Static HTML/CSS/JS. No build step. Deploy to Netlify (publish directory `.`). The contact form uses Netlify Forms.
+Static HTML/CSS/JS. No build step. Deploy to Netlify (publish directory `.`). The contact form posts to a Google Apps Script web app, which writes to a Google Sheet. The URL is the form `action` in `contact.html`.
 
 ## Brand assets (guidelines v1.0, December 2026)
 - `assets/nazariya-logo-black.svg`: header lockup, on Paper.
@@ -16,7 +16,7 @@ Every client brand sits on a tile. `data-tone` sets the tile colour:
 
 If a logo is invisible, change its tile's `data-tone` between `light` and `dark` in `work.html`, `index.html` and `collaborations.html`. If an image fails to load, the brand name shows as a bold wordmark on the same tile.
 
-Client logos are hotlinked. Before launch, save them into `assets/` and point each `<img src>` there. This matters most for the Instagram profile images: Instagram links expire within days.
+Client logos are hotlinked. Run the "Localise client logos" GitHub Action to copy them into `assets/clients/`. The three Instagram avatars had expired and now show as wordmarks. Before launch, save them into `assets/` and point each `<img src>` there. This matters most for the Instagram profile images: Instagram links expire within days.
 
 ## To finish
 - `afsana.jpg` and `dipnita.jpg` were taken from the Shrabansri proposal. Replace them with higher-resolution originals (Afsana's is small).
